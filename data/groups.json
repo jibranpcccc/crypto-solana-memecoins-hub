@@ -1,5 +1,24 @@
 [
   {
+    "title": "Solana Developer Discord Server",
+    "platform": "Discord",
+    "category": "Solana Development",
+    "memberCount": "95,000+ members",
+    "description": "Official developer server for building on Solana, Anchor framework, RPC infrastructure, and validator operations.",
+    "joinUrl": "https://discord.gg/solana",
+    "tags": [
+      "solana",
+      "discord",
+      "developers",
+      "validators"
+    ],
+    "id": "crypto-solana-memecoins-hub-discord-14",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "title": "r/SatoshiStreetBets High-Beta Alpha",
     "platform": "Reddit",
     "category": "Trading & Alpha",
@@ -15,7 +34,7 @@
     "id": "crypto-solana-memecoins-hub-reddit-13",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -967,24 +986,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Solana Developer Discord Server",
-    "platform": "Discord",
-    "category": "Solana Development",
-    "memberCount": "95,000+ members",
-    "description": "Official developer server for building on Solana, Anchor framework, RPC infrastructure, and validator operations.",
-    "joinUrl": "https://discord.gg/solana",
-    "tags": [
-      "solana",
-      "discord",
-      "developers",
-      "validators"
-    ],
-    "id": "crypto-solana-memecoins-hub-discord-14",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Raydium Protocol Discord Server",
